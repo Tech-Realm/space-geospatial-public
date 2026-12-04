@@ -1,0 +1,9 @@
+id: geospatial-public
+title: "Geospatial (public packs)"
+category: data-growth
+category_title: "Data & growth"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the geospatial space: 6 complete public packs."
+license: MIT
+env: []

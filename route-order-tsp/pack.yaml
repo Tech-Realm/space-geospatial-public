@@ -1,0 +1,35 @@
+name: route-order-tsp
+version: 1.0.0
+category: geospatial
+summary: "order delivery stops into a short round trip with nearest-neighbour plus 2-opt improvement"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: delivery-stop-order
+outcome: "order delivery stops into a short round trip with nearest-neighbour plus 2-opt improvement"
+inputs: "CSV (name,lat,lon), first row is the depot"
+tools: [python3]
+compute: own
+domain_knowledge: "travelling salesman heuristics: nearest neighbour + 2-opt"
+verification: L2
+evidence: "outcome/results.json (run r_541fbb6311, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.04s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/route.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+  - id: ortools
+    cost: free
+    needs: {tools: [python3]}
+    note: "Google OR-Tools for VRP with capacity/time windows (pip install ortools)"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

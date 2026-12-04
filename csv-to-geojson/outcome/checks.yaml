@@ -1,0 +1,4 @@
+checks:
+  - name: geojson-fixture
+    run: "mkdir -p out && python3 code/csv2geojson.py outcome/fixtures/shops.csv out/shops.geojson"
+    expect_regex: "features 2 skipped 2 first \\[74\\.35, 31\\.52\\]"

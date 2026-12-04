@@ -1,0 +1,5 @@
+refs:
+  - url: "https://trs.jpl.nasa.gov/handle/2014/40409"
+    rights: "public documentation, linked not copied"
+  - url: "https://pyproj4.github.io/pyproj/stable/api/geod.html"
+    rights: "public documentation, linked not copied"

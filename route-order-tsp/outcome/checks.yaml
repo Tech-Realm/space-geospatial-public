@@ -1,0 +1,4 @@
+checks:
+  - name: route-fixture
+    run: "python3 code/route.py outcome/fixtures/stops.csv"
+    expect_regex: "order Depot > [\\s\\S]* > Depot\\nnn_km [\\d.]+ opt_km (3\\d|4[0-4])\\.\\d\\d"
