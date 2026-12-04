@@ -15,7 +15,7 @@ Goal: Summarise a set of points: bounding box, centroid and a GeoJSON bbox ready
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### csv-to-geojson 1.0.0
 
@@ -27,7 +27,7 @@ Goal: Convert a CSV of locations into a valid GeoJSON FeatureCollection ready fo
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### distance-matrix 1.0.0
 
@@ -39,7 +39,7 @@ Goal: Compute great-circle (haversine) distances between points and the nearest 
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### point-in-polygon 1.0.0
 
@@ -51,7 +51,7 @@ Goal: Assign each point to the GeoJSON zone polygon that contains it (delivery z
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### polygon-area-perimeter 1.0.0
 
@@ -63,7 +63,7 @@ Goal: Measure the area and perimeter of GeoJSON polygons in square metres and me
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### route-order-tsp 1.0.0
 
@@ -75,5 +75,5 @@ Goal: Order delivery stops into a short round trip with nearest-neighbour plus 2
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 <!-- lp:generated:end -->
