@@ -3,67 +3,21 @@
 
 Space `geospatial-public` · category data-growth · visibility public-approved · owner waleed
 
+## data-growth
+
+### geospatial-toolkit 1.0.0
+
+5 small geospatial tools in one pack, each with its own spec, fixture and check: bounding-box-and-centroid, csv-to-geojson, distance-matrix, point-in-polygon, polygon-area-perimeter.
+
+Goal: Pick the tool for the job, read its own spec, run it from its folder.
+
+- path: `geospatial-toolkit/`
+- keys: none
+- tools: python3
+- tested with: claude-fable-5-2
+- checks: L1 executed · 5/5 via local · reliability 2/2
+
 ## geospatial
-
-### bounding-box-and-centroid 1.0.0
-
-summarise a set of points: bounding box, centroid and a GeoJSON bbox ready for map fitBounds
-
-Goal: Summarise a set of points: bounding box, centroid and a GeoJSON bbox ready for map fitBounds.
-
-- path: `bounding-box-and-centroid/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### csv-to-geojson 1.0.0
-
-convert a CSV of locations into a valid GeoJSON FeatureCollection ready for any web map
-
-Goal: Convert a CSV of locations into a valid GeoJSON FeatureCollection ready for any web map.
-
-- path: `csv-to-geojson/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### distance-matrix 1.0.0
-
-compute great-circle (haversine) distances between points and the nearest neighbour of each
-
-Goal: Compute great-circle (haversine) distances between points and the nearest neighbour of each.
-
-- path: `distance-matrix/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### point-in-polygon 1.0.0
-
-assign each point to the GeoJSON zone polygon that contains it (delivery zones, districts)
-
-Goal: Assign each point to the GeoJSON zone polygon that contains it (delivery zones, districts).
-
-- path: `point-in-polygon/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### polygon-area-perimeter 1.0.0
-
-measure the area and perimeter of GeoJSON polygons in square metres and metres
-
-Goal: Measure the area and perimeter of GeoJSON polygons in square metres and metres.
-
-- path: `polygon-area-perimeter/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### route-order-tsp 1.0.0
 

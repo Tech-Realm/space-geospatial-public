@@ -1,0 +1,8 @@
+checks:
+  - {"name": "bounding-box-and-centroid.extent-fixture", "run": "cd tools/bounding-box-and-centroid && { python3 code/extent.py outcome/fixtures/pts.csv ; }", "expect_regex": "bbox \\[74\\.0000, 31\\.0000, 75\\.0000, 32\\.0000\\]\\ncentroid 31\\.50\\d\\d 74\\.5000"}
+  - {"name": "csv-to-geojson.geojson-fixture", "run": "cd tools/csv-to-geojson && { mkdir -p out && python3 code/csv2geojson.py outcome/fixtures/shops.csv out/shops.geojson ; }", "expect_regex": "features 2 skipped 2 first \\[74\\.35, 31\\.52\\]"}
+  - {"name": "distance-matrix.distances-fixture", "run": "cd tools/distance-matrix && { python3 code/distances.py outcome/fixtures/p.csv ; }", "expect_regex": "Multan nearest Islamabad 41\\d\\.\\d km[\\s\\S]*Multan-Karachi 73\\d\\.\\d km"}
+  - {"name": "point-in-polygon.pip-fixture", "run": "cd tools/point-in-polygon && { python3 code/pip.py outcome/fixtures/zones.geojson outcome/fixtures/pts.csv ; }", "expect_regex": "p1 ZoneA\\np2 ZoneB\\np3 OUTSIDE\\np4 OUTSIDE"}
+  - {"name": "polygon-area-perimeter.km-square", "run": "cd tools/polygon-area-perimeter && { python3 code/area.py outcome/fixtures/sq.geojson ; }", "expect_regex": "km-square area_m2 (99\\d{4}|100\\d{4}) area_ha (99\\.\\d\\d|100\\.\\d\\d) perimeter_m (399\\d|400\\d)"}
+rubric:
+  - "Each tool's result is correct on a file of your own."

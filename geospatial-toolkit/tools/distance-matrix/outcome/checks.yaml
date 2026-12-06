@@ -1,0 +1,4 @@
+checks:
+  - name: distances-fixture
+    run: "python3 code/distances.py outcome/fixtures/p.csv"
+    expect_regex: "Multan nearest Islamabad 41\\d\\.\\d km[\\s\\S]*Multan-Karachi 73\\d\\.\\d km"
