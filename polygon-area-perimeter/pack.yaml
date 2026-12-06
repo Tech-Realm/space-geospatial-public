@@ -1,0 +1,35 @@
+name: polygon-area-perimeter
+version: 1.0.0
+category: geospatial
+summary: "measure the area and perimeter of GeoJSON polygons in square metres and metres"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: polygon-area
+outcome: "measure the area and perimeter of GeoJSON polygons in square metres and metres"
+inputs: "GeoJSON FeatureCollection of polygons"
+tools: [python3]
+compute: own
+domain_knowledge: "spherical excess area formula (as used by geodesy libraries' simple mode) and haversine perimeter"
+verification: L2
+evidence: "outcome/results.json (run r_80a7b51f93, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.04s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/area.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+  - id: gdal-ogr
+    cost: free
+    needs: {tools: [ogr2ogr]}
+    note: "GDAL/OGR for format conversion and reprojection at scale (brew install gdal)"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

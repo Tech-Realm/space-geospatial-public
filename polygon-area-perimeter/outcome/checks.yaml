@@ -1,0 +1,4 @@
+checks:
+  - name: km-square
+    run: "python3 code/area.py outcome/fixtures/sq.geojson"
+    expect_regex: "km-square area_m2 (99\\d{4}|100\\d{4}) area_ha (99\\.\\d\\d|100\\.\\d\\d) perimeter_m (399\\d|400\\d)"
